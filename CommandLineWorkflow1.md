@@ -17,8 +17,8 @@ Like many Java applications, PROMNeT++ is distributed, in binary form, as a JAR 
 ## Phase 1 - Performing the translation ##
 
   1. Navigate to your OMNeT++ workspace directory. By default, assuming OMNeT++ is installed under _C:\omnetpp-4.3_, said workspace directory is located under under _C:\omnetpp-4.3\samples_
-  1. Create a new folder for your (soon to be) OMNeT++ project, in this case, _OneThirdRule_ <br><br><img src='https://promnetpp.googlecode.com/svn/media/CreateFolderOneThirdRule.png' />
-<ol><li>Navigate to the folder you just created and copy the PROMELA model (typically, a file with a <i>.pml</i> extension) that is to be submitted for translation to it. For this guide, said model is <i>NewOneThirdRule.pml</i><br><br><img src='https://promnetpp.googlecode.com/svn/media/CopyPMLFile.png' />
+  1. Create a new folder for your (soon to be) OMNeT++ project, in this case, _OneThirdRule_ <br><br>[[resources/CreateFolderOneThirdRule.png]]
+<ol><li>Navigate to the folder you just created and copy the PROMELA model (typically, a file with a <i>.pml</i> extension) that is to be submitted for translation to it. For this guide, said model is <i>NewOneThirdRule.pml</i><br><br>[[resources/CopyPMLFile.png]]
 </li><li>Open a command prompt/shell/terminal at your current location. In Windows Vista and above, this can be easily done by holding down either of the <i>Shift</i> keys and choosing the <i>Open command window here</i> option.<br>
 </li><li>Type in (or copy and paste) the following commands:<br>
 <ul><li>For Windows users:<br>
@@ -38,16 +38,16 @@ java -enableassertions -jar $PROMNETPP_HOME/promnetpp.jar NewOneThirdRule.pml<br
 
 <ol><li>Launch the OMNeT++ IDE, via the standard <i>omnetpp</i> command.<br>
 </li><li>Select File|New|OMNeT++ Project...<br>
-</li><li>Under the <i>Project name</i> field, type the name of your project, as per the name of the folder you created in step 2 of the previous phase (in this guide's case, <i>OneThirdRule</i>)<br><br><img src='https://promnetpp.googlecode.com/svn/media/NewOmnetppProjectOneThirdRule.png' />
-</li><li>Proceed to the next page of the New OMNeT++ Project wizard, and choose <i>Empty project</i> as your template.<br><br><img src='https://promnetpp.googlecode.com/svn/media/CreateEmptyProject.png' />
+</li><li>Under the <i>Project name</i> field, type the name of your project, as per the name of the folder you created in step 2 of the previous phase (in this guide's case, <i>OneThirdRule</i>)<br><br>[[resources/NewOmnetppProjectOneThirdRule.png]]
+</li><li>Proceed to the next page of the New OMNeT++ Project wizard, and choose <i>Empty project</i> as your template.<br><br>[[resources/CreateEmptyProject.png]]
 </li><li>Finish the project's creation by clicking on the <i>Finish</i> button.<br>
 <ul><li>Alternatively, should you have any need to alter the toolchains and/or configurations for your project proceed to the next pages of the wizard and make any changes you desire. I suspect most users do not need to do this, however.</li></ul></li></ol>
 
 <h2>Phase 3 - Compiling and running</h2>
 
-<ol><li>At this point, you will most likely notice that your newly-created project contains an error. This is to be expected, as the OMNeT++ IDE, by default, creates a <i>package.ned</i> file which contains a package declaration. PROMNeT++ makes no use of packages; as such, all you have to do is delete the <i>package.ned</i> file. You may do this by either highlighting the file and pressing <i>Delete</i> on your keyboard, or by right-clicking on the file and choosing <i>Delete</i>, as shown below.<br><br><img src='https://promnetpp.googlecode.com/svn/media/DeletePackageNED.png' />
-</li><li>Compile your project by right-clicking on it and choosing <i>Build Project</i>.<br><br><img src='https://promnetpp.googlecode.com/svn/media/BuildProject.png' />
-</li><li>Finally, run a graphical simulation by right-clicking on your project and selecting Run As|OMNeT++ Simulation<br><br>The simulation environment shall resemble the screenshot below:<br><img src='https://promnetpp.googlecode.com/svn/media/OneThirdRuleSimulationEnvironment.png' /></li></ol>
+<ol><li>At this point, you will most likely notice that your newly-created project contains an error. This is to be expected, as the OMNeT++ IDE, by default, creates a <i>package.ned</i> file which contains a package declaration. PROMNeT++ makes no use of packages; as such, all you have to do is delete the <i>package.ned</i> file. You may do this by either highlighting the file and pressing <i>Delete</i> on your keyboard, or by right-clicking on the file and choosing <i>Delete</i>, as shown below.<br><br>[[resources/DeletePackageNED.png]]
+</li><li>Compile your project by right-clicking on it and choosing <i>Build Project</i>.<br><br>[[resources/BuildProject.png]]
+</li><li>Finally, run a graphical simulation by right-clicking on your project and selecting Run As|OMNeT++ Simulation<br><br>The simulation environment shall resemble the screenshot below:<br>[[resources/OneThirdRuleSimulationEnvironment.png]]</li></ol>
 
 <h2>Final remarks</h2>
 
