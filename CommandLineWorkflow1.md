@@ -9,7 +9,9 @@ Like many Java applications, PROMNeT++ is distributed, in binary form, as a JAR 
   * OMNeT++ must be fully functional, meaning it must be possible to launch its IDE via the standard _omnetpp_ command. Furthermore, it must be possible to run simulations, preferrably using OMNeT++'s graphical simulation environment (Tkenv).
     * We will resort to both OMNeT++'s IDE and graphical simulation environment later on.
     * Most samples that come with OMNeT++'s distribution should suffice when determining whether or not is possible to perform a graphical simulation.
-  * PROMNeT++ (its JAR file and any other files that come with its standard distribution) must have been extracted to a directory of your choice; this guide will assume _C:\promnetpp_ as said directory. The screenshot below illustrates the contents of PROMNeT++'s standard distribution.<br><br><img src='https://promnetpp.googlecode.com/svn/media/Distribution1.png' /></li></ul>
+  * PROMNeT++ (its JAR file and any other files that come with its standard distribution) must have been extracted to a directory of your choice; this guide will assume _C:\promnetpp_ as said directory. The screenshot below illustrates the contents of PROMNeT++'s standard distribution.
+
+[[resources/Distribution1.png]]
 
 # Steps #
 ## Phase 1 - Performing the translation ##
