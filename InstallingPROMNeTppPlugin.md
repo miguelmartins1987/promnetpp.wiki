@@ -37,7 +37,7 @@ Although not strictly necessary to use PROMNeT++, the plug-in allows for direct 
 9. In the event that a _Security Warning</i> pops up, ignore it by clicking <i>OK_. This is to be expected, as the plug-in's content has not yet been signed (as of this guide's time of writing).<br>
 
 10. Restart the OMNeT++ IDE when prompted, and the plug-in will be ready for use.
-[[resources/RestartOmnetpp.png]]</li></ol>
+[[resources/RestartOmnetpp.png]]
 
 # Method 2 - Installing the plugin via update site
 See <a href='InstallingPROMNeTppPluginUpdateSite.md'>this article</a>.
