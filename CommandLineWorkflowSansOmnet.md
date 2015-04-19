@@ -20,21 +20,22 @@ This Wiki page is to be regarded as a guide to perform a PROMELA to C++ translat
 
   1. Assuming PROMNeT++ has been extracted to a directory of your choice, as per the above prerequisites, you (the user) must, first and foremost, _edit the default-configuration.xml file that's packaged with the distribution_, by using a text editor. We'll be editing the option named "spinHome", so that PROMNeT++ knows where to find Spin (for verification purposes).
     * There should be a line in the configuration file similar to
+```xml
+    <simpleOption name="spinHome" value="C:/spin" />
 ```
-<simpleOption name="spinHome" value="C:/spin" />
-```
-    * The rule of thumb is: **"spinHome" must point to the directory where Spin is installed, and in particular, the Spin executable, regardless of whether said executable was obtained by compiling Spin from source or not.**
+    * The rule of thumb is: "spinHome" must point to the directory where Spin is installed, and in particular, the Spin executable, regardless of whether said executable was obtained by compiling Spin from source or not.
     * If you're using Linux or OS X, for example, it could look something like this:
-```
+```xml
 <simpleOption name="spinHome" value="/Users/yourusername/Spin" />
 ```
-    * Furthermore, **it is important that the value does not contain a trailing forward slash ("/")**, which means:
+
+    * Furthermore, it is important that the value does not contain a trailing forward slash ("/"), which means:
       * Wrong!
-```
+```xml
 <simpleOption name="spinHome" value="/Users/yourusername/Spin/" />
 ```
       * Right!
-```
+```xml
 <simpleOption name="spinHome" value="/Users/yourusername/Spin" />
 ```
     * Remember to save any changes to the file when done.
