@@ -1,10 +1,10 @@
-# Basic template data #
-  * **Name:** round\_based\_protocol\_generic
-  * **Rationale:** Template for Round-Based Consensus Protocols.
+# Basic template data
+* **Name:** round\_based\_protocol\_generic
+* **Rationale:** Template for Round-Based Consensus Protocols.
 
-# Basic structure #
+# Basic structure
 
-```
+```C
 /*
  * Copyright (c) <year>, <name of copyright holder>
  * Use is subject to license terms.
