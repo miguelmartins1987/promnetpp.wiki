@@ -30,4 +30,4 @@ Although not strictly necessary to use PROMNeT++, the plug-in allows for direct 
 
 # Plug-in installed. Now how do I use it?
 
-See <a href='UsingPROMNeTppPlugin.md'>this article</a> for instructions on how to use the plug-in.
+See [this article](UsingPROMNeTppPlugin) for instructions on how to use the plug-in.
