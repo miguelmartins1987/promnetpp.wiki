@@ -2,7 +2,7 @@
 
 Although not strictly necessary to use PROMNeT++, the plug-in allows for direct translation inside the OMNeT++ IDE. This guide currently illustrates its installation procedure under a Windows environment; however, installation under any other environment should be very similar, if not practically equal.
 
-# Method 1 - Installing the plugin via manual download
+# Installing the plugin via manual download
 
 1. Head over to the <a href='https://code.google.com/p/promnetpp/downloads/list'>_Downloads_</a> page and download the latest _promnetpp-plugin-x.y.z.zip_ file, where _x.y.z_ corresponds to the latest version number. _Do not extract the zip file's contents, as it is unecessary._
 
@@ -27,9 +27,6 @@ Although not strictly necessary to use PROMNeT++, the plug-in allows for direct 
 9. In the event that a _Security Warning_ pops up, ignore it by clicking _OK_. This is to be expected, as the plug-in's content has not yet been signed (as of this guide's time of writing).
 10. Restart the OMNeT++ IDE when prompted, and the plug-in will be ready for use.  
 [[resources/RestartOmnetpp.png]]  
-
-# Method 2 - Installing the plugin via update site
-See <a href='InstallingPROMNeTppPluginUpdateSite.md'>this article</a>.
 
 # Plug-in installed. Now how do I use it?
 
