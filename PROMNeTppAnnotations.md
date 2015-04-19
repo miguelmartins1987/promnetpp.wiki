@@ -16,5 +16,4 @@ PROMNeT++, although fully automated, needs some "guidance" from its user, in the
 As of this guide's time of writing, there's only one template, for Round-Based Consensus Protocols. Developers who re-use PROMNeT++'s code, or use PROMNeT++ as basis for their work, are encouraged to make it so that their tool works on different types of protocols.
 
 # Template list
-
-<ul><li><a href='https://code.google.com/p/promnetpp/wiki/Template_RoundBasedProtocolGeneric'>"round_based_protocol_generic"</a> (Implementation: RoundBasedProtocolGeneric.java)
+["round_based_protocol_generic"](Template_RoundBasedProtocolGeneric) (Implementation: RoundBasedProtocolGeneric.java)
