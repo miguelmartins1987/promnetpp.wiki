@@ -20,21 +20,24 @@ Although not strictly necessary to use PROMNeT++, the plug-in allows for direct 
 
 [[resources/BrowseToZipFile.png]]
 
-5. The _Location</i> field should now point to the directory where the archive selected in the previous step is located. It is always preceded by  <i>jar:file:</i> and is delimited by an exclamation mark (!) at the end. An example of this would be <i>jar:file:/C:/tmp/promnetpp-plugin-0.0.1.zip!/</i>, as per the screenshot above. Click <i>OK_ to confirm.
+5. The _Location_ field should now point to the directory where the archive selected in the previous step is located. It is always preceded by  _jar:file:_ and is delimited by an exclamation mark (!) at the end. An example of this would be _jar:file:/C:/tmp/promnetpp-plugin-0.0.1.zip!/_, as per the screenshot above. Click _OK_ to confirm.
+
 [[resources/ArchiveLocationClickOK.png]]
 
-6. If done correctly, an entry for the plugin should appear. Confirm that you want to install the plugin by marking the entry's checkbox and clicking on the _Next >_ button to proceed to the next page.<br>
-    * If no entry for the plugin shows up, try unchecking the box labelled _Group items by category_<br>.<br>[[resources/MarkTheCheckboxAndClickNext.png]]
+6. If done correctly, an entry for the plugin should appear. Confirm that you want to install the plugin by marking the entry's checkbox and clicking on the _Next >_ button to proceed to the next page.
+    * If no entry for the plugin shows up, try unchecking the box labelled _Group items by category_.
+	
+[[resources/MarkTheCheckboxAndClickNext.png]]
 
-7. You should be on the _Install Details</i> page at this point, as illustrated below. For the vast majority (if not for all) of the users, there should be no need to actually check out the plugin's details. Proceed to the next page by, once again, clicking on the <i>Next >_ button.
+7. You should be on the _Install Details_ page at this point, as illustrated below. For the vast majority (if not for all) of the users, there should be no need to actually check out the plugin's details. Proceed to the next page by, once again, clicking on the _Next >_ button.
 
 [[resources/InstallDetailsClickNext.png]]
 
-8. Review the enclosed license presented on the _Review Licenses</i> page, if needed. Naturally, like any other plugin for Eclipse (or, in this case, the OMNeT++ IDE, which is Eclipse-based), you must accept the terms of the license agreement in order to install and use this plugin. Confirm that you want to install the plugin by clicking on <i>I accept the terms of the license agreement</i>, and clicking on the <i>Finish_ button thereafter.
+8. Review the enclosed license presented on the _Review Licenses_ page, if needed. Naturally, like any other plugin for Eclipse (or, in this case, the OMNeT++ IDE, which is Eclipse-based), you must accept the terms of the license agreement in order to install and use this plugin. Confirm that you want to install the plugin by clicking on _I accept the terms of the license agreement_, and clicking on the _Finish_ button thereafter.
 
 [[resources/AcceptTermsAndClickFinish.png]]
 
-9. In the event that a _Security Warning</i> pops up, ignore it by clicking <i>OK_. This is to be expected, as the plug-in's content has not yet been signed (as of this guide's time of writing).<br>
+9. In the event that a _Security Warning_ pops up, ignore it by clicking _OK_. This is to be expected, as the plug-in's content has not yet been signed (as of this guide's time of writing).<br>
 
 10. Restart the OMNeT++ IDE when prompted, and the plug-in will be ready for use.
 [[resources/RestartOmnetpp.png]]
